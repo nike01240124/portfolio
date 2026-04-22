@@ -1,0 +1,232 @@
+{
+  "main": {
+    "id": "9e7f9f2f98269cf4",
+    "type": "split",
+    "children": [
+      {
+        "id": "e1ec1e5056739b13",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "65ec61943a62023b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "03_Reference_Notes/Clippings/「スピ垢×Thread×note」で稼ぐ裏技：フォロワー14人でも0→1達成！月商56万になった話  モジママ.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "「スピ垢×Thread×note」で稼ぐ裏技：フォロワー14人でも0→1達成！月商56万になった話  モジママ"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "2722248a6bfcb0c8",
+    "type": "split",
+    "children": [
+      {
+        "id": "53cb6d90c9bb6751",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7865363955652a19",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "ファイルエクスプローラ"
+            }
+          },
+          {
+            "id": "8bd998da2d3538dc",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "検索"
+            }
+          },
+          {
+            "id": "cbb3cd0ee489c076",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "ブックマーク"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "66ffc5f60412c137",
+    "type": "split",
+    "children": [
+      {
+        "id": "7779429602037e54",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "30409e7e2b349b1d",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "バックリンク"
+            }
+          },
+          {
+            "id": "d3a84216f1438891",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "アウトゴーイングリンク"
+            }
+          },
+          {
+            "id": "9dbcefbbde5e7667",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "タグ"
+            }
+          },
+          {
+            "id": "c56321699de230d5",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "すべてのプロパティ"
+            }
+          },
+          {
+            "id": "edcaaff124f7d095",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "無題のファイル.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "無題のファイルのアウトライン"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:新規ベースを作成": false,
+      "switcher:クイックスイッチャーを開く": false,
+      "graph:グラフビューを開く": false,
+      "canvas:新規キャンバスを作成": false,
+      "daily-notes:今日のデイリーノートを開く": false,
+      "templates:テンプレートを挿入": false,
+      "command-palette:コマンドパレットを開く": false
+    }
+  },
+  "active": "7865363955652a19",
+  "lastOpenFiles": [
+    "index.html",
+    "02_Apps_Developments/portfolio-site/index.html",
+    "02_Apps_Developments/portfolio-site",
+    "portfolio.html.tmp.1840.1776180091254",
+    "portfolio.html",
+    "04_project/20260409_スキノマチガイThreads復縁アカウント運用/1776179107992_IMG_5705.png",
+    "discord_uploads/1776179107992_IMG_5705.png",
+    "04_project/CLAUDE.md",
+    "03_Reference_Notes/CLAUDE.md",
+    "02_Apps_Developments/CLAUDE.md",
+    "01_Persona_Projects/02_VOXY_NIKI/CLAUDE.md",
+    "01_Persona_Projects/CLAUDE.md",
+    "03_Reference_Notes/Clippings/SNSを使わずnoteだけで収益化！「アルゴリズムに愛される」10の入り口戦略｜モリヤマ ナホ.md",
+    "03_Reference_Notes/Clippings/「スピ垢×Thread×note」で稼ぐ裏技：フォロワー14人でも0→1達成！月商56万になった話  モジママ.md",
+    "03_Reference_Notes/Clippings/Threads×noteでスピ系を収益化する完全ロードマップ『現実操術』｜6ヶ月で560万円を作った、発信・導線・商品設計の全手順公開｜えにし.md",
+    "03_Reference_Notes/Clippings/note ――つくる、つながる、とどける。.md",
+    "03_Reference_Notes/Clippings/見られ方の育て方─「この人のnoteなら読みたい」と思われるThreads設計=ブランディング｜ライ@Threads×noteノウハウコレクターを卒業させる猫.md",
+    "無題のファイル.canvas",
+    "03_Reference_Notes/Clippings/売れる恋愛noteは「買う人から」つくる！即売れに近道できるキーワードとは？【特典付き】｜モリヤマ ナホ.md",
+    "Clippings/🟥【完全保存版】出逢いは「運」ちゃう、100%「物理」やねん！会いたい人と絶対に引き合う『共振共鳴』21日間実践プログラム｜YURI（結梨嘉望） 世界を繋ぐニューリーダー.md",
+    "Clippings/【note限定書籍】聴き流すだけで幸運体質を作る「奇跡の周波数ワーク」｜Jeg作家願望実現研究家.md",
+    "03_Reference_Notes/Clippings/“Claude Codeのセキュリティ設定7選”.md",
+    "04_project/20260409_スキノマチガイThreads復縁アカウント運用/ターゲットの声/01_Discordメモ.md",
+    "03_Reference_Notes/Clippings/【プレビュー】🎁『Claude Code 危険な罠』企画｜りく  初心者のためのThreads攻略｜note.md",
+    "03_Reference_Notes/Clippings/【プレビュー】投稿の解説から設計のお話までしちゃいました｜ライ@Threads×noteノウハウコレクターを卒業させる猫｜note.md",
+    "04_project/20260409_アラタThreads復縁アカウント運用/ターゲットの声/01_Discordメモ.md",
+    "04_project/20260407_復縁Threadsアカウント立ち上げ/投稿素材/20260408_001.md",
+    "04_project/20260407_復縁Threadsアカウント立ち上げ/投稿素材",
+    "04_project/20260407_復縁Threadsアカウント立ち上げ/投稿管理_PDCA.md",
+    "03_Reference_Notes/Clippings/【プレビュー】【完全保存版】noteが売れない人に足りてない「購買心理テクニック」の全て｜麦わら｜note.md",
+    "04_project/20260407_復縁Threadsアカウント立ち上げ/ペルソナ設計書.md",
+    "04_project/20260407_復縁Threadsアカウント立ち上げ",
+    "01_Persona_Projects/01_kazuki_ai_gyakushu/EmotionLogs/感情ログ.md",
+    "02_Apps_Developments/claude-discord-bot/modules/claude-handler.js",
+    "02_Apps_Developments/claude-discord-bot/modules/claude-handler.js.tmp.14152.1775397020561",
+    "02_Apps_Developments/claude-discord-bot/modules/command-router.js",
+    "02_Apps_Developments/claude-discord-bot/modules",
+    "discord_uploads/1775078136521_IMG_5690.png",
+    "discord_uploads/1775078138674_IMG_5692.png",
+    "Clippings/【学生・若手歓迎】ClaudeでWeb問い合わせフォームURLを抽出＆送信するお仕事（継続発注あり）のお仕事(AI営業・マーケティング支援)【クラウドワークス】.md",
+    "Clippings/Notebook LMで過去の好事例をイラストも交えながら図にしたいのお仕事(AI・チャットボット開発)【クラウドワークス】.md",
+    "discord_uploads/1775078137509_IMG_5691.png",
+    "02_K_Spiritual/Image/Kアイコン画像.png",
+    "01_kazuki_ai_gyakushu/Image/Kアイコン画像.png",
+    "画像/Gemini_Generated_Image_f3vl1hf3vl1hf3vl.png"
+  ]
+}

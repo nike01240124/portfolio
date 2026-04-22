@@ -1,0 +1,16 @@
+{
+  "discord_webhook_url": "https://discordapp.com/api/webhooks/1487092245986541571/X2ybrC7Ysgb1FRA0Pgx6btUw3DMJuGLuQ7ScNqpbuuIfkfQY3mtRcrAVhDRmfNuU_nIt",
+  "project_name": "VOXYニキ1000人フォロワー戦略",
+  "start_date": "2026-03-27",
+  "end_date": "2026-04-26",
+  "target_followers": 1000,
+  "account": "@voxy_kaitai",
+  "roadmap_path": "C:/Users/kazuki sogo/K_SUPIRITUAL_Antigravity/04_project/20260327_VOXYニキ1000人フォロワー戦略/01_ロードマップ.md",
+  "progress_path": "C:/Users/kazuki sogo/K_SUPIRITUAL_Antigravity/04_project/20260327_VOXYニキ1000人フォロワー戦略/02_進捗記録.md",
+  "alert_thresholds": {
+    "consecutive_low_gain_days": 3,
+    "low_gain_per_day": 5,
+    "low_engagement_rate": 2.0,
+    "consecutive_missed_posts": 2
+  }
+}

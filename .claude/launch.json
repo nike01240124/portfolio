@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "MoguLog (Static HTML)",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["02_Apps_Developments/MoguLog/serve.js"],
+      "port": 3000
+    },
+    {
+      "name": "Antigravity Discord Bot",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["02_Apps_Developments/antigravity-discord-bot/discord_bot.js"],
+      "port": 18080
+    }
+  ]
+}

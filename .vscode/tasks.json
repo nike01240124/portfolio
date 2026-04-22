@@ -1,0 +1,20 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Start Discord Memo Bot",
+      "type": "shell",
+      "command": "node scripts/discord_memo_listener.mjs",
+      "runOptions": {
+        "runOn": "folderOpen"
+      },
+      "presentation": {
+        "reveal": "silent",
+        "panel": "shared",
+        "group": "discord-bot"
+      },
+      "notificationLimit": 1,
+      "problemMatcher": []
+    }
+  ]
+}

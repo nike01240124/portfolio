@@ -1,0 +1,36 @@
+node_modules/
+.env
+discord_uploads/
+discord_interaction.log
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+test*.txt
+test_injection.js
+debug_dom.js
+inspect_dom.js
+restart_antigravity_debug.bat
+.DS_Store
+Thumbs.db
+tests/*.png
+dom_dump.json
+debug/
+
+# 診断・デバッグ用一時ファイル
+current_json.txt
+current_targets.txt
+diag_results.json
+full_json_targets.json
+targets.txt
+targets_new.txt
+url_dump.txt
+url_full_list.txt
+
+# Ignore local workspace outputs, but keep placeholder files
+workspace/**
+!workspace/.gitkeep
+!workspace/**/.gitkeep
+
+# バックアップファイル
+*.bak

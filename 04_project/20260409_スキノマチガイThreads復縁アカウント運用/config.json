@@ -1,0 +1,31 @@
+{
+  "project_name": "アラタThreads復縁アカウント運用",
+  "start_date": "2026-04-10",
+  "end_date": "2026-05-10",
+  "target_followers": 3000,
+  "account": "@arata._.88",
+  "account_name": "スキノマチガイ",
+  "platform": "threads",
+  "genre": "復縁・恋愛",
+  "posting": {
+    "daily_minimum": 5,
+    "schedule": ["07:00", "12:00", "20:00", "22:00", "24:00"],
+    "must_times": ["20:00", "22:00", "24:00"]
+  },
+  "monetization": {
+    "note_price": 2980,
+    "note_start_phase": 4,
+    "carousel_link_position": 3
+  },
+  "alert_thresholds": {
+    "consecutive_low_gain_days": 3,
+    "low_gain_per_day": 15,
+    "low_engagement_rate": 3.0,
+    "consecutive_missed_posts": 2
+  },
+  "daily_actions": {
+    "replies": 20,
+    "likes": 30,
+    "follows": 20
+  }
+}

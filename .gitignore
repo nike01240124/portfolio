@@ -1,0 +1,6 @@
+scripts/discord_bot_config.json
+02_Apps_Developments/claude-discord-bot/bot-config.json
+**/bot-config.json
+**/.env
+**/.env.local
+**/node_modules/
